@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-04T10:58:15",
-  "count": 119,
+  "generated_at": "2026-12-05T18:24:00",
+  "count": 124,
   "items": [
+    {
+      "id": "wikisource_20261205_002",
+      "title": "民报发刊词（孙文·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 9,
+      "category": "社科",
+      "word_count": 512,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261205_005",
+      "title": "故乡（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261205_003",
+      "title": "孔乙己（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261205_001",
+      "title": "差不多先生传（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 5,
+      "category": "文学",
+      "word_count": 515,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261205_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_004/manifest.json"
+    },
     {
       "id": "wikisource_20261204_004",
       "title": "民报发刊词（孙文·节选）",

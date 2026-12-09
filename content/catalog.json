@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-08T20:57:40",
-  "count": 139,
+  "generated_at": "2026-12-09T22:30:05",
+  "count": 144,
   "items": [
+    {
+      "id": "wikisource_20261209_005",
+      "title": "祝福（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 6,
+      "category": "文学",
+      "word_count": 494,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261209_002",
+      "title": "民报发刊词（孙文·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 9,
+      "category": "社科",
+      "word_count": 512,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261209_003",
+      "title": "狂人日记（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 7,
+      "category": "文学",
+      "word_count": 500,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261209_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261209_001",
+      "title": "药（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_001/manifest.json"
+    },
     {
       "id": "wikisource_20261208_004",
       "title": "民报发刊词（孙文·节选）",

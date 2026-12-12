@@ -1,16 +1,56 @@
 {
-  "generated_at": "2026-12-12T01:51:32",
-  "count": 154,
+  "generated_at": "2026-12-13T00:42:08",
+  "count": 159,
   "items": [
     {
-      "id": "wikisource_20261212_001",
-      "title": "社戏（鲁迅·节选）",
+      "id": "wikisource_20261213_003",
+      "title": "背影（朱自清·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-12-12",
+      "published_at": "2026-12-13",
+      "level": 6,
+      "category": "文学",
+      "word_count": 509,
+      "path": "content/wikisource/2026-12-13/wikisource_20261213_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261213_005",
+      "title": "差不多先生传（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-13",
       "level": 5,
       "category": "文学",
-      "word_count": 529,
-      "path": "content/wikisource/2026-12-12/wikisource_20261212_001/manifest.json"
+      "word_count": 515,
+      "path": "content/wikisource/2026-12-13/wikisource_20261213_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261213_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-13",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-13/wikisource_20261213_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261213_002",
+      "title": "民报发刊词（孙文·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-13",
+      "level": 9,
+      "category": "社科",
+      "word_count": 512,
+      "path": "content/wikisource/2026-12-13/wikisource_20261213_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261213_001",
+      "title": "一件小事（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-13",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-12-13/wikisource_20261213_001/manifest.json"
     },
     {
       "id": "wikisource_20261212_004",
@@ -33,6 +73,16 @@
       "path": "content/wikisource/2026-12-12/wikisource_20261212_002/manifest.json"
     },
     {
+      "id": "wikisource_20261212_001",
+      "title": "社戏（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-12",
+      "level": 5,
+      "category": "文学",
+      "word_count": 529,
+      "path": "content/wikisource/2026-12-12/wikisource_20261212_001/manifest.json"
+    },
+    {
       "id": "wikisource_20261212_005",
       "title": "背影（朱自清·节选）",
       "source": "维基文库·公版书",
@@ -53,14 +103,14 @@
       "path": "content/wikisource/2026-12-12/wikisource_20261212_003/manifest.json"
     },
     {
-      "id": "wikisource_20261211_005",
-      "title": "一件小事（鲁迅·节选）",
+      "id": "wikisource_20261211_002",
+      "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-11",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-12-11/wikisource_20261211_005/manifest.json"
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-12-11/wikisource_20261211_002/manifest.json"
     },
     {
       "id": "wikisource_20261211_004",
@@ -83,14 +133,14 @@
       "path": "content/wikisource/2026-12-11/wikisource_20261211_003/manifest.json"
     },
     {
-      "id": "wikisource_20261211_002",
-      "title": "容忍与自由（胡适·节选）",
+      "id": "wikisource_20261211_005",
+      "title": "一件小事（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-11",
-      "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-12-11/wikisource_20261211_002/manifest.json"
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-12-11/wikisource_20261211_005/manifest.json"
     },
     {
       "id": "wikisource_20261211_001",
@@ -103,24 +153,14 @@
       "path": "content/wikisource/2026-12-11/wikisource_20261211_001/manifest.json"
     },
     {
-      "id": "wikisource_20261209_004",
-      "title": "敬告青年（陈独秀·节选）",
+      "id": "wikisource_20261209_005",
+      "title": "祝福（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-09",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-12-09/wikisource_20261209_004/manifest.json"
-    },
-    {
-      "id": "wikisource_20261209_003",
-      "title": "狂人日记（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-09",
-      "level": 7,
+      "level": 6,
       "category": "文学",
-      "word_count": 500,
-      "path": "content/wikisource/2026-12-09/wikisource_20261209_003/manifest.json"
+      "word_count": 494,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_005/manifest.json"
     },
     {
       "id": "wikisource_20261209_002",
@@ -133,6 +173,26 @@
       "path": "content/wikisource/2026-12-09/wikisource_20261209_002/manifest.json"
     },
     {
+      "id": "wikisource_20261209_003",
+      "title": "狂人日记（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 7,
+      "category": "文学",
+      "word_count": 500,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261209_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-09",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-09/wikisource_20261209_004/manifest.json"
+    },
+    {
       "id": "wikisource_20261209_001",
       "title": "药（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -141,26 +201,6 @@
       "category": "文学",
       "word_count": 520,
       "path": "content/wikisource/2026-12-09/wikisource_20261209_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261209_005",
-      "title": "祝福（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-09",
-      "level": 6,
-      "category": "文学",
-      "word_count": 494,
-      "path": "content/wikisource/2026-12-09/wikisource_20261209_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261208_002",
-      "title": "文学改良刍议（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-08",
-      "level": 9,
-      "category": "社科",
-      "word_count": 500,
-      "path": "content/wikisource/2026-12-08/wikisource_20261208_002/manifest.json"
     },
     {
       "id": "wikisource_20261208_004",
@@ -203,34 +243,14 @@
       "path": "content/wikisource/2026-12-08/wikisource_20261208_005/manifest.json"
     },
     {
-      "id": "wikisource_20261207_001",
-      "title": "故乡（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-07",
-      "level": 6,
-      "category": "文学",
-      "word_count": 527,
-      "path": "content/wikisource/2026-12-07/wikisource_20261207_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261207_004",
+      "id": "wikisource_20261208_002",
       "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "level": 9,
       "category": "社科",
       "word_count": 500,
-      "path": "content/wikisource/2026-12-07/wikisource_20261207_004/manifest.json"
-    },
-    {
-      "id": "wikisource_20261207_002",
-      "title": "容忍与自由（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-07",
-      "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-12-07/wikisource_20261207_002/manifest.json"
+      "path": "content/wikisource/2026-12-08/wikisource_20261208_002/manifest.json"
     },
     {
       "id": "wikisource_20261207_005",
@@ -253,6 +273,56 @@
       "path": "content/wikisource/2026-12-07/wikisource_20261207_003/manifest.json"
     },
     {
+      "id": "wikisource_20261207_004",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-07",
+      "level": 9,
+      "category": "社科",
+      "word_count": 500,
+      "path": "content/wikisource/2026-12-07/wikisource_20261207_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261207_002",
+      "title": "容忍与自由（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-07",
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-12-07/wikisource_20261207_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261207_001",
+      "title": "故乡（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-07",
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-12-07/wikisource_20261207_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261206_002",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-06",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-06/wikisource_20261206_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261206_003",
+      "title": "故乡（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-06",
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-12-06/wikisource_20261206_003/manifest.json"
+    },
+    {
       "id": "wikisource_20261206_004",
       "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
@@ -273,26 +343,6 @@
       "path": "content/wikisource/2026-12-06/wikisource_20261206_005/manifest.json"
     },
     {
-      "id": "wikisource_20261206_003",
-      "title": "故乡（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-06",
-      "level": 6,
-      "category": "文学",
-      "word_count": 527,
-      "path": "content/wikisource/2026-12-06/wikisource_20261206_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261206_002",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-06",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-12-06/wikisource_20261206_002/manifest.json"
-    },
-    {
       "id": "wikisource_20261206_001",
       "title": "孔乙己（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -301,26 +351,6 @@
       "category": "文学",
       "word_count": 523,
       "path": "content/wikisource/2026-12-06/wikisource_20261206_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261205_003",
-      "title": "孔乙己（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-05",
-      "level": 7,
-      "category": "文学",
-      "word_count": 523,
-      "path": "content/wikisource/2026-12-05/wikisource_20261205_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261205_005",
-      "title": "故乡（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-05",
-      "level": 6,
-      "category": "文学",
-      "word_count": 527,
-      "path": "content/wikisource/2026-12-05/wikisource_20261205_005/manifest.json"
     },
     {
       "id": "wikisource_20261205_002",
@@ -333,14 +363,24 @@
       "path": "content/wikisource/2026-12-05/wikisource_20261205_002/manifest.json"
     },
     {
-      "id": "wikisource_20261205_004",
-      "title": "敬告青年（陈独秀·节选）",
+      "id": "wikisource_20261205_005",
+      "title": "故乡（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-05",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-12-05/wikisource_20261205_004/manifest.json"
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261205_003",
+      "title": "孔乙己（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-05",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_003/manifest.json"
     },
     {
       "id": "wikisource_20261205_001",
@@ -353,24 +393,14 @@
       "path": "content/wikisource/2026-12-05/wikisource_20261205_001/manifest.json"
     },
     {
-      "id": "wikisource_20261204_001",
-      "title": "背影（朱自清·节选）",
+      "id": "wikisource_20261205_004",
+      "title": "敬告青年（陈独秀·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-12-04",
-      "level": 6,
-      "category": "文学",
-      "word_count": 509,
-      "path": "content/wikisource/2026-12-04/wikisource_20261204_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261204_003",
-      "title": "差不多先生传（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-04",
-      "level": 5,
-      "category": "文学",
-      "word_count": 515,
-      "path": "content/wikisource/2026-12-04/wikisource_20261204_003/manifest.json"
+      "published_at": "2026-12-05",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-12-05/wikisource_20261205_004/manifest.json"
     },
     {
       "id": "wikisource_20261204_004",
@@ -383,16 +413,6 @@
       "path": "content/wikisource/2026-12-04/wikisource_20261204_004/manifest.json"
     },
     {
-      "id": "wikisource_20261204_002",
-      "title": "文学改良刍议（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-04",
-      "level": 9,
-      "category": "社科",
-      "word_count": 500,
-      "path": "content/wikisource/2026-12-04/wikisource_20261204_002/manifest.json"
-    },
-    {
       "id": "wikisource_20261204_005",
       "title": "孔乙己（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -403,14 +423,34 @@
       "path": "content/wikisource/2026-12-04/wikisource_20261204_005/manifest.json"
     },
     {
-      "id": "wikisource_20261203_004",
+      "id": "wikisource_20261204_002",
       "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "level": 9,
       "category": "社科",
       "word_count": 500,
-      "path": "content/wikisource/2026-12-03/wikisource_20261203_004/manifest.json"
+      "path": "content/wikisource/2026-12-04/wikisource_20261204_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261204_003",
+      "title": "差不多先生传（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-04",
+      "level": 5,
+      "category": "文学",
+      "word_count": 515,
+      "path": "content/wikisource/2026-12-04/wikisource_20261204_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261204_001",
+      "title": "背影（朱自清·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-04",
+      "level": 6,
+      "category": "文学",
+      "word_count": 509,
+      "path": "content/wikisource/2026-12-04/wikisource_20261204_001/manifest.json"
     },
     {
       "id": "wikisource_20261203_001",
@@ -423,14 +463,14 @@
       "path": "content/wikisource/2026-12-03/wikisource_20261203_001/manifest.json"
     },
     {
-      "id": "wikisource_20261203_002",
-      "title": "容忍与自由（胡适·节选）",
+      "id": "wikisource_20261203_005",
+      "title": "差不多先生传（胡适·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-03",
       "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-12-03/wikisource_20261203_002/manifest.json"
+      "category": "文学",
+      "word_count": 515,
+      "path": "content/wikisource/2026-12-03/wikisource_20261203_005/manifest.json"
     },
     {
       "id": "wikisource_20261203_003",
@@ -443,14 +483,44 @@
       "path": "content/wikisource/2026-12-03/wikisource_20261203_003/manifest.json"
     },
     {
-      "id": "wikisource_20261203_005",
-      "title": "差不多先生传（胡适·节选）",
+      "id": "wikisource_20261203_002",
+      "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-12-03",
       "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-12-03/wikisource_20261203_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261203_004",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-03",
+      "level": 9,
+      "category": "社科",
+      "word_count": 500,
+      "path": "content/wikisource/2026-12-03/wikisource_20261203_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261202_005",
+      "title": "背影（朱自清·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-02",
+      "level": 6,
       "category": "文学",
-      "word_count": 515,
-      "path": "content/wikisource/2026-12-03/wikisource_20261203_005/manifest.json"
+      "word_count": 509,
+      "path": "content/wikisource/2026-12-02/wikisource_20261202_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261202_004",
+      "title": "容忍与自由（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-02",
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-12-02/wikisource_20261202_004/manifest.json"
     },
     {
       "id": "wikisource_20261202_002",
@@ -473,16 +543,6 @@
       "path": "content/wikisource/2026-12-02/wikisource_20261202_001/manifest.json"
     },
     {
-      "id": "wikisource_20261202_004",
-      "title": "容忍与自由（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-02",
-      "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-12-02/wikisource_20261202_004/manifest.json"
-    },
-    {
       "id": "wikisource_20261202_003",
       "title": "一件小事（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -491,16 +551,6 @@
       "category": "文学",
       "word_count": 520,
       "path": "content/wikisource/2026-12-02/wikisource_20261202_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261202_005",
-      "title": "背影（朱自清·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-12-02",
-      "level": 6,
-      "category": "文学",
-      "word_count": 509,
-      "path": "content/wikisource/2026-12-02/wikisource_20261202_005/manifest.json"
     },
     {
       "id": "wikisource_20261130_005",
@@ -523,14 +573,14 @@
       "path": "content/wikisource/2026-11-30/wikisource_20261130_002/manifest.json"
     },
     {
-      "id": "wikisource_20261130_001",
-      "title": "狂人日记（鲁迅·节选）",
+      "id": "wikisource_20261130_004",
+      "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-30",
-      "level": 7,
-      "category": "文学",
-      "word_count": 500,
-      "path": "content/wikisource/2026-11-30/wikisource_20261130_001/manifest.json"
+      "level": 9,
+      "category": "社科",
+      "word_count": 512,
+      "path": "content/wikisource/2026-11-30/wikisource_20261130_004/manifest.json"
     },
     {
       "id": "wikisource_20261130_003",
@@ -543,14 +593,14 @@
       "path": "content/wikisource/2026-11-30/wikisource_20261130_003/manifest.json"
     },
     {
-      "id": "wikisource_20261130_004",
-      "title": "民报发刊词（孙文·节选）",
+      "id": "wikisource_20261130_001",
+      "title": "狂人日记（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-30",
-      "level": 9,
-      "category": "社科",
-      "word_count": 512,
-      "path": "content/wikisource/2026-11-30/wikisource_20261130_004/manifest.json"
+      "level": 7,
+      "category": "文学",
+      "word_count": 500,
+      "path": "content/wikisource/2026-11-30/wikisource_20261130_001/manifest.json"
     },
     {
       "id": "wikisource_20261129_001",
@@ -573,16 +623,6 @@
       "path": "content/wikisource/2026-11-29/wikisource_20261129_004/manifest.json"
     },
     {
-      "id": "wikisource_20261129_005",
-      "title": "祝福（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-29",
-      "level": 6,
-      "category": "文学",
-      "word_count": 494,
-      "path": "content/wikisource/2026-11-29/wikisource_20261129_005/manifest.json"
-    },
-    {
       "id": "wikisource_20261129_002",
       "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
@@ -593,6 +633,16 @@
       "path": "content/wikisource/2026-11-29/wikisource_20261129_002/manifest.json"
     },
     {
+      "id": "wikisource_20261129_005",
+      "title": "祝福（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-29",
+      "level": 6,
+      "category": "文学",
+      "word_count": 494,
+      "path": "content/wikisource/2026-11-29/wikisource_20261129_005/manifest.json"
+    },
+    {
       "id": "wikisource_20261129_003",
       "title": "狂人日记（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -601,36 +651,6 @@
       "category": "文学",
       "word_count": 500,
       "path": "content/wikisource/2026-11-29/wikisource_20261129_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261128_001",
-      "title": "阿Q正传（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-28",
-      "level": 6,
-      "category": "文学",
-      "word_count": 533,
-      "path": "content/wikisource/2026-11-28/wikisource_20261128_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261128_003",
-      "title": "药（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-28",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-28/wikisource_20261128_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261128_002",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-28",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-28/wikisource_20261128_002/manifest.json"
     },
     {
       "id": "wikisource_20261128_004",
@@ -653,14 +673,44 @@
       "path": "content/wikisource/2026-11-28/wikisource_20261128_005/manifest.json"
     },
     {
-      "id": "wikisource_20261127_001",
-      "title": "故乡（鲁迅·节选）",
+      "id": "wikisource_20261128_002",
+      "title": "敬告青年（陈独秀·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-27",
+      "published_at": "2026-11-28",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-28/wikisource_20261128_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261128_001",
+      "title": "阿Q正传（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-28",
       "level": 6,
       "category": "文学",
-      "word_count": 527,
-      "path": "content/wikisource/2026-11-27/wikisource_20261127_001/manifest.json"
+      "word_count": 533,
+      "path": "content/wikisource/2026-11-28/wikisource_20261128_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261128_003",
+      "title": "药（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-28",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-28/wikisource_20261128_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261127_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-27",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-27/wikisource_20261127_004/manifest.json"
     },
     {
       "id": "wikisource_20261127_002",
@@ -673,14 +723,14 @@
       "path": "content/wikisource/2026-11-27/wikisource_20261127_002/manifest.json"
     },
     {
-      "id": "wikisource_20261127_004",
-      "title": "敬告青年（陈独秀·节选）",
+      "id": "wikisource_20261127_001",
+      "title": "故乡（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-27",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-27/wikisource_20261127_004/manifest.json"
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-11-27/wikisource_20261127_001/manifest.json"
     },
     {
       "id": "wikisource_20261127_003",
@@ -703,16 +753,6 @@
       "path": "content/wikisource/2026-11-27/wikisource_20261127_005/manifest.json"
     },
     {
-      "id": "wikisource_20261126_003",
-      "title": "故乡（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-26",
-      "level": 6,
-      "category": "文学",
-      "word_count": 527,
-      "path": "content/wikisource/2026-11-26/wikisource_20261126_003/manifest.json"
-    },
-    {
       "id": "wikisource_20261126_005",
       "title": "阿Q正传（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -721,16 +761,6 @@
       "category": "文学",
       "word_count": 533,
       "path": "content/wikisource/2026-11-26/wikisource_20261126_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261126_001",
-      "title": "孔乙己（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-26",
-      "level": 7,
-      "category": "文学",
-      "word_count": 523,
-      "path": "content/wikisource/2026-11-26/wikisource_20261126_001/manifest.json"
     },
     {
       "id": "wikisource_20261126_002",
@@ -743,6 +773,16 @@
       "path": "content/wikisource/2026-11-26/wikisource_20261126_002/manifest.json"
     },
     {
+      "id": "wikisource_20261126_003",
+      "title": "故乡（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-26",
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-11-26/wikisource_20261126_003/manifest.json"
+    },
+    {
       "id": "wikisource_20261126_004",
       "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
@@ -753,24 +793,14 @@
       "path": "content/wikisource/2026-11-26/wikisource_20261126_004/manifest.json"
     },
     {
-      "id": "wikisource_20261125_002",
-      "title": "容忍与自由（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-25",
-      "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-11-25/wikisource_20261125_002/manifest.json"
-    },
-    {
-      "id": "wikisource_20261125_003",
+      "id": "wikisource_20261126_001",
       "title": "孔乙己（鲁迅·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-25",
+      "published_at": "2026-11-26",
       "level": 7,
       "category": "文学",
       "word_count": 523,
-      "path": "content/wikisource/2026-11-25/wikisource_20261125_003/manifest.json"
+      "path": "content/wikisource/2026-11-26/wikisource_20261126_001/manifest.json"
     },
     {
       "id": "wikisource_20261125_001",
@@ -783,14 +813,14 @@
       "path": "content/wikisource/2026-11-25/wikisource_20261125_001/manifest.json"
     },
     {
-      "id": "wikisource_20261125_004",
-      "title": "文学改良刍议（胡适·节选）",
+      "id": "wikisource_20261125_003",
+      "title": "孔乙己（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-25",
-      "level": 9,
-      "category": "社科",
-      "word_count": 500,
-      "path": "content/wikisource/2026-11-25/wikisource_20261125_004/manifest.json"
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-11-25/wikisource_20261125_003/manifest.json"
     },
     {
       "id": "wikisource_20261125_005",
@@ -803,14 +833,24 @@
       "path": "content/wikisource/2026-11-25/wikisource_20261125_005/manifest.json"
     },
     {
-      "id": "wikisource_20261124_004",
+      "id": "wikisource_20261125_004",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-25",
+      "level": 9,
+      "category": "社科",
+      "word_count": 500,
+      "path": "content/wikisource/2026-11-25/wikisource_20261125_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261125_002",
       "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-24",
+      "published_at": "2026-11-25",
       "level": 5,
       "category": "社科",
       "word_count": 486,
-      "path": "content/wikisource/2026-11-24/wikisource_20261124_004/manifest.json"
+      "path": "content/wikisource/2026-11-25/wikisource_20261125_002/manifest.json"
     },
     {
       "id": "wikisource_20261124_005",
@@ -821,16 +861,6 @@
       "category": "文学",
       "word_count": 523,
       "path": "content/wikisource/2026-11-24/wikisource_20261124_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261124_002",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-24",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-24/wikisource_20261124_002/manifest.json"
     },
     {
       "id": "wikisource_20261124_001",
@@ -851,6 +881,26 @@
       "category": "文学",
       "word_count": 515,
       "path": "content/wikisource/2026-11-24/wikisource_20261124_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261124_004",
+      "title": "容忍与自由（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-24",
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-11-24/wikisource_20261124_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261124_002",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-24",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-24/wikisource_20261124_002/manifest.json"
     },
     {
       "id": "wikisource_20261123_001",
@@ -883,16 +933,6 @@
       "path": "content/wikisource/2026-11-23/wikisource_20261123_003/manifest.json"
     },
     {
-      "id": "wikisource_20261123_004",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-23",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-23/wikisource_20261123_004/manifest.json"
-    },
-    {
       "id": "wikisource_20261123_002",
       "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
@@ -903,44 +943,14 @@
       "path": "content/wikisource/2026-11-23/wikisource_20261123_002/manifest.json"
     },
     {
-      "id": "wikisource_20261122_002",
-      "title": "文学改良刍议（胡适·节选）",
+      "id": "wikisource_20261123_004",
+      "title": "敬告青年（陈独秀·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-22",
+      "published_at": "2026-11-23",
       "level": 9,
       "category": "社科",
-      "word_count": 500,
-      "path": "content/wikisource/2026-11-22/wikisource_20261122_002/manifest.json"
-    },
-    {
-      "id": "wikisource_20261122_005",
-      "title": "背影（朱自清·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-22",
-      "level": 6,
-      "category": "文学",
-      "word_count": 509,
-      "path": "content/wikisource/2026-11-22/wikisource_20261122_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261122_003",
-      "title": "一件小事（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-22",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-22/wikisource_20261122_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261122_004",
-      "title": "民报发刊词（孙文·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-22",
-      "level": 9,
-      "category": "社科",
-      "word_count": 512,
-      "path": "content/wikisource/2026-11-22/wikisource_20261122_004/manifest.json"
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-23/wikisource_20261123_004/manifest.json"
     },
     {
       "id": "wikisource_20261122_001",
@@ -953,44 +963,44 @@
       "path": "content/wikisource/2026-11-22/wikisource_20261122_001/manifest.json"
     },
     {
-      "id": "wikisource_20261121_005",
-      "title": "一件小事（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-21",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-21/wikisource_20261121_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261121_004",
+      "id": "wikisource_20261122_002",
       "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-21",
+      "published_at": "2026-11-22",
       "level": 9,
       "category": "社科",
       "word_count": 500,
-      "path": "content/wikisource/2026-11-21/wikisource_20261121_004/manifest.json"
+      "path": "content/wikisource/2026-11-22/wikisource_20261122_002/manifest.json"
     },
     {
-      "id": "wikisource_20261121_002",
-      "title": "容忍与自由（胡适·节选）",
+      "id": "wikisource_20261122_004",
+      "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-21",
-      "level": 5,
+      "published_at": "2026-11-22",
+      "level": 9,
       "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-11-21/wikisource_20261121_002/manifest.json"
+      "word_count": 512,
+      "path": "content/wikisource/2026-11-22/wikisource_20261122_004/manifest.json"
     },
     {
-      "id": "wikisource_20261121_003",
-      "title": "社戏（鲁迅·节选）",
+      "id": "wikisource_20261122_003",
+      "title": "一件小事（鲁迅·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-21",
-      "level": 5,
+      "published_at": "2026-11-22",
+      "level": 6,
       "category": "文学",
-      "word_count": 529,
-      "path": "content/wikisource/2026-11-21/wikisource_20261121_003/manifest.json"
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-22/wikisource_20261122_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261122_005",
+      "title": "背影（朱自清·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-22",
+      "level": 6,
+      "category": "文学",
+      "word_count": 509,
+      "path": "content/wikisource/2026-11-22/wikisource_20261122_005/manifest.json"
     },
     {
       "id": "wikisource_20261121_001",
@@ -1003,34 +1013,44 @@
       "path": "content/wikisource/2026-11-21/wikisource_20261121_001/manifest.json"
     },
     {
-      "id": "wikisource_20261120_001",
-      "title": "狂人日记（鲁迅·节选）",
+      "id": "wikisource_20261121_005",
+      "title": "一件小事（鲁迅·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-20",
-      "level": 7,
-      "category": "文学",
-      "word_count": 500,
-      "path": "content/wikisource/2026-11-20/wikisource_20261120_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261120_002",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-20",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-20/wikisource_20261120_002/manifest.json"
-    },
-    {
-      "id": "wikisource_20261120_003",
-      "title": "祝福（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-20",
+      "published_at": "2026-11-21",
       "level": 6,
       "category": "文学",
-      "word_count": 494,
-      "path": "content/wikisource/2026-11-20/wikisource_20261120_003/manifest.json"
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-21/wikisource_20261121_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261121_002",
+      "title": "容忍与自由（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-21",
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-11-21/wikisource_20261121_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261121_004",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-21",
+      "level": 9,
+      "category": "社科",
+      "word_count": 500,
+      "path": "content/wikisource/2026-11-21/wikisource_20261121_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261121_003",
+      "title": "社戏（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-21",
+      "level": 5,
+      "category": "文学",
+      "word_count": 529,
+      "path": "content/wikisource/2026-11-21/wikisource_20261121_003/manifest.json"
     },
     {
       "id": "wikisource_20261120_004",
@@ -1043,6 +1063,36 @@
       "path": "content/wikisource/2026-11-20/wikisource_20261120_004/manifest.json"
     },
     {
+      "id": "wikisource_20261120_002",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-20",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-20/wikisource_20261120_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261120_001",
+      "title": "狂人日记（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-20",
+      "level": 7,
+      "category": "文学",
+      "word_count": 500,
+      "path": "content/wikisource/2026-11-20/wikisource_20261120_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261120_003",
+      "title": "祝福（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-20",
+      "level": 6,
+      "category": "文学",
+      "word_count": 494,
+      "path": "content/wikisource/2026-11-20/wikisource_20261120_003/manifest.json"
+    },
+    {
       "id": "wikisource_20261120_005",
       "title": "社戏（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -1051,26 +1101,6 @@
       "category": "文学",
       "word_count": 529,
       "path": "content/wikisource/2026-11-20/wikisource_20261120_005/manifest.json"
-    },
-    {
-      "id": "wikisource_20261119_001",
-      "title": "药（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-19",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-19/wikisource_20261119_001/manifest.json"
-    },
-    {
-      "id": "wikisource_20261119_004",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-19",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-19/wikisource_20261119_004/manifest.json"
     },
     {
       "id": "wikisource_20261119_005",
@@ -1083,14 +1113,24 @@
       "path": "content/wikisource/2026-11-19/wikisource_20261119_005/manifest.json"
     },
     {
-      "id": "wikisource_20261119_003",
-      "title": "狂人日记（鲁迅·节选）",
+      "id": "wikisource_20261119_004",
+      "title": "敬告青年（陈独秀·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-19",
-      "level": 7,
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-19/wikisource_20261119_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261119_001",
+      "title": "药（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-19",
+      "level": 6,
       "category": "文学",
-      "word_count": 500,
-      "path": "content/wikisource/2026-11-19/wikisource_20261119_003/manifest.json"
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-19/wikisource_20261119_001/manifest.json"
     },
     {
       "id": "wikisource_20261119_002",
@@ -1103,14 +1143,14 @@
       "path": "content/wikisource/2026-11-19/wikisource_20261119_002/manifest.json"
     },
     {
-      "id": "wikisource_20261118_002",
-      "title": "文学改良刍议（胡适·节选）",
+      "id": "wikisource_20261119_003",
+      "title": "狂人日记（鲁迅·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-18",
-      "level": 9,
-      "category": "社科",
-      "word_count": 490,
-      "path": "content/wikisource/2026-11-18/wikisource_20261118_002/manifest.json"
+      "published_at": "2026-11-19",
+      "level": 7,
+      "category": "文学",
+      "word_count": 500,
+      "path": "content/wikisource/2026-11-19/wikisource_20261119_003/manifest.json"
     },
     {
       "id": "wikisource_20261118_004",
@@ -1123,16 +1163,6 @@
       "path": "content/wikisource/2026-11-18/wikisource_20261118_004/manifest.json"
     },
     {
-      "id": "wikisource_20261118_001",
-      "title": "阿Q正传（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-18",
-      "level": 6,
-      "category": "文学",
-      "word_count": 533,
-      "path": "content/wikisource/2026-11-18/wikisource_20261118_001/manifest.json"
-    },
-    {
       "id": "wikisource_20261118_003",
       "title": "药（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -1141,6 +1171,26 @@
       "category": "文学",
       "word_count": 520,
       "path": "content/wikisource/2026-11-18/wikisource_20261118_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261118_002",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-18",
+      "level": 9,
+      "category": "社科",
+      "word_count": 490,
+      "path": "content/wikisource/2026-11-18/wikisource_20261118_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261118_001",
+      "title": "阿Q正传（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-18",
+      "level": 6,
+      "category": "文学",
+      "word_count": 533,
+      "path": "content/wikisource/2026-11-18/wikisource_20261118_001/manifest.json"
     },
     {
       "id": "wikisource_20261118_005",
@@ -1163,26 +1213,6 @@
       "path": "content/wikisource/2026-11-17/wikisource_20261117_005/manifest.json"
     },
     {
-      "id": "wikisource_20261117_003",
-      "title": "阿Q正传（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-17",
-      "level": 6,
-      "category": "文学",
-      "word_count": 533,
-      "path": "content/wikisource/2026-11-17/wikisource_20261117_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261117_004",
-      "title": "文学改良刍议（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-17",
-      "level": 9,
-      "category": "社科",
-      "word_count": 490,
-      "path": "content/wikisource/2026-11-17/wikisource_20261117_004/manifest.json"
-    },
-    {
       "id": "wikisource_20261117_001",
       "title": "故乡（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -1191,6 +1221,16 @@
       "category": "文学",
       "word_count": 527,
       "path": "content/wikisource/2026-11-17/wikisource_20261117_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261117_003",
+      "title": "阿Q正传（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-17",
+      "level": 6,
+      "category": "文学",
+      "word_count": 533,
+      "path": "content/wikisource/2026-11-17/wikisource_20261117_003/manifest.json"
     },
     {
       "id": "wikisource_20261117_002",
@@ -1203,14 +1243,14 @@
       "path": "content/wikisource/2026-11-17/wikisource_20261117_002/manifest.json"
     },
     {
-      "id": "wikisource_20261116_005",
-      "title": "阿Q正传（鲁迅·节选）",
+      "id": "wikisource_20261117_004",
+      "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-16",
-      "level": 6,
-      "category": "文学",
-      "word_count": 533,
-      "path": "content/wikisource/2026-11-16/wikisource_20261116_005/manifest.json"
+      "published_at": "2026-11-17",
+      "level": 9,
+      "category": "社科",
+      "word_count": 490,
+      "path": "content/wikisource/2026-11-17/wikisource_20261117_004/manifest.json"
     },
     {
       "id": "wikisource_20261116_001",
@@ -1223,6 +1263,16 @@
       "path": "content/wikisource/2026-11-16/wikisource_20261116_001/manifest.json"
     },
     {
+      "id": "wikisource_20261116_002",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-16",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-16/wikisource_20261116_002/manifest.json"
+    },
+    {
       "id": "wikisource_20261116_004",
       "title": "容忍与自由（胡适·节选）",
       "source": "维基文库·公版书",
@@ -1233,14 +1283,14 @@
       "path": "content/wikisource/2026-11-16/wikisource_20261116_004/manifest.json"
     },
     {
-      "id": "wikisource_20261116_002",
-      "title": "敬告青年（陈独秀·节选）",
+      "id": "wikisource_20261116_005",
+      "title": "阿Q正传（鲁迅·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-16",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-16/wikisource_20261116_002/manifest.json"
+      "level": 6,
+      "category": "文学",
+      "word_count": 533,
+      "path": "content/wikisource/2026-11-16/wikisource_20261116_005/manifest.json"
     },
     {
       "id": "wikisource_20261116_003",
@@ -1253,16 +1303,6 @@
       "path": "content/wikisource/2026-11-16/wikisource_20261116_003/manifest.json"
     },
     {
-      "id": "wikisource_20261115_003",
-      "title": "孔乙己（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-15",
-      "level": 7,
-      "category": "文学",
-      "word_count": 523,
-      "path": "content/wikisource/2026-11-15/wikisource_20261115_003/manifest.json"
-    },
-    {
       "id": "wikisource_20261115_002",
       "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
@@ -1273,16 +1313,6 @@
       "path": "content/wikisource/2026-11-15/wikisource_20261115_002/manifest.json"
     },
     {
-      "id": "wikisource_20261115_004",
-      "title": "敬告青年（陈独秀·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-15",
-      "level": 9,
-      "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-15/wikisource_20261115_004/manifest.json"
-    },
-    {
       "id": "wikisource_20261115_001",
       "title": "差不多先生传（胡适·节选）",
       "source": "维基文库·公版书",
@@ -1291,6 +1321,26 @@
       "category": "文学",
       "word_count": 515,
       "path": "content/wikisource/2026-11-15/wikisource_20261115_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261115_003",
+      "title": "孔乙己（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-15",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-11-15/wikisource_20261115_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261115_004",
+      "title": "敬告青年（陈独秀·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-15",
+      "level": 9,
+      "category": "社科",
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-15/wikisource_20261115_004/manifest.json"
     },
     {
       "id": "wikisource_20261115_005",
@@ -1313,16 +1363,6 @@
       "path": "content/wikisource/2026-11-14/wikisource_20261114_002/manifest.json"
     },
     {
-      "id": "wikisource_20261114_005",
-      "title": "孔乙己（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-14",
-      "level": 7,
-      "category": "文学",
-      "word_count": 523,
-      "path": "content/wikisource/2026-11-14/wikisource_20261114_005/manifest.json"
-    },
-    {
       "id": "wikisource_20261114_003",
       "title": "差不多先生传（胡适·节选）",
       "source": "维基文库·公版书",
@@ -1331,16 +1371,6 @@
       "category": "文学",
       "word_count": 515,
       "path": "content/wikisource/2026-11-14/wikisource_20261114_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261114_004",
-      "title": "民报发刊词（孙文·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-14",
-      "level": 9,
-      "category": "社科",
-      "word_count": 512,
-      "path": "content/wikisource/2026-11-14/wikisource_20261114_004/manifest.json"
     },
     {
       "id": "wikisource_20261114_001",
@@ -1353,14 +1383,34 @@
       "path": "content/wikisource/2026-11-14/wikisource_20261114_001/manifest.json"
     },
     {
-      "id": "wikisource_20261113_004",
-      "title": "文学改良刍议（胡适·节选）",
+      "id": "wikisource_20261114_005",
+      "title": "孔乙己（鲁迅·节选）",
       "source": "维基文库·公版书",
-      "published_at": "2026-11-13",
+      "published_at": "2026-11-14",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-11-14/wikisource_20261114_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261114_004",
+      "title": "民报发刊词（孙文·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-14",
       "level": 9,
       "category": "社科",
-      "word_count": 490,
-      "path": "content/wikisource/2026-11-13/wikisource_20261113_004/manifest.json"
+      "word_count": 512,
+      "path": "content/wikisource/2026-11-14/wikisource_20261114_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261113_001",
+      "title": "一件小事（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-13",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-13/wikisource_20261113_001/manifest.json"
     },
     {
       "id": "wikisource_20261113_003",
@@ -1373,14 +1423,14 @@
       "path": "content/wikisource/2026-11-13/wikisource_20261113_003/manifest.json"
     },
     {
-      "id": "wikisource_20261113_001",
-      "title": "一件小事（鲁迅·节选）",
+      "id": "wikisource_20261113_004",
+      "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-13",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-13/wikisource_20261113_001/manifest.json"
+      "level": 9,
+      "category": "社科",
+      "word_count": 490,
+      "path": "content/wikisource/2026-11-13/wikisource_20261113_004/manifest.json"
     },
     {
       "id": "wikisource_20261113_002",
@@ -1413,6 +1463,16 @@
       "path": "content/wikisource/2026-11-12/wikisource_20261112_010/manifest.json"
     },
     {
+      "id": "wikisource_20261112_009",
+      "title": "孔乙己（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_009/manifest.json"
+    },
+    {
       "id": "wikisource_20261112_006",
       "title": "文学改良刍议（胡适·节选）",
       "source": "维基文库·公版书",
@@ -1421,56 +1481,6 @@
       "category": "社科",
       "word_count": 490,
       "path": "content/wikisource/2026-11-12/wikisource_20261112_006/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_003",
-      "title": "一件小事（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_003/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_011",
-      "title": "阿Q正传（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 6,
-      "category": "文学",
-      "word_count": 533,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_011/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_014",
-      "title": "祝福（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 6,
-      "category": "文学",
-      "word_count": 494,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_014/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_004",
-      "title": "容忍与自由（胡适·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 5,
-      "category": "社科",
-      "word_count": 486,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_004/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_012",
-      "title": "药（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 6,
-      "category": "文学",
-      "word_count": 520,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_012/manifest.json"
     },
     {
       "id": "wikisource_20261112_005",
@@ -1483,16 +1493,6 @@
       "path": "content/wikisource/2026-11-12/wikisource_20261112_005/manifest.json"
     },
     {
-      "id": "wikisource_20261112_009",
-      "title": "孔乙己（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 7,
-      "category": "文学",
-      "word_count": 523,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_009/manifest.json"
-    },
-    {
       "id": "wikisource_20261112_013",
       "title": "狂人日记（鲁迅·节选）",
       "source": "维基文库·公版书",
@@ -1503,24 +1503,24 @@
       "path": "content/wikisource/2026-11-12/wikisource_20261112_013/manifest.json"
     },
     {
-      "id": "wikisource_20261112_002",
-      "title": "敬告青年（陈独秀·节选）",
+      "id": "wikisource_20261112_014",
+      "title": "祝福（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 6,
+      "category": "文学",
+      "word_count": 494,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_014/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_008",
+      "title": "民报发刊词（孙文·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-12",
       "level": 9,
       "category": "社科",
-      "word_count": 524,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_002/manifest.json"
-    },
-    {
-      "id": "wikisource_20261112_001",
-      "title": "社戏（鲁迅·节选）",
-      "source": "维基文库·公版书",
-      "published_at": "2026-11-12",
-      "level": 5,
-      "category": "文学",
-      "word_count": 529,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_001/manifest.json"
+      "word_count": 512,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_008/manifest.json"
     },
     {
       "id": "wikisource_20261112_007",
@@ -1533,14 +1533,64 @@
       "path": "content/wikisource/2026-11-12/wikisource_20261112_007/manifest.json"
     },
     {
-      "id": "wikisource_20261112_008",
-      "title": "民报发刊词（孙文·节选）",
+      "id": "wikisource_20261112_011",
+      "title": "阿Q正传（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 6,
+      "category": "文学",
+      "word_count": 533,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_011/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_004",
+      "title": "容忍与自由（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 5,
+      "category": "社科",
+      "word_count": 486,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_004/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_001",
+      "title": "社戏（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 5,
+      "category": "文学",
+      "word_count": 529,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_012",
+      "title": "药（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_012/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_002",
+      "title": "敬告青年（陈独秀·节选）",
       "source": "维基文库·公版书",
       "published_at": "2026-11-12",
       "level": 9,
       "category": "社科",
-      "word_count": 512,
-      "path": "content/wikisource/2026-11-12/wikisource_20261112_008/manifest.json"
+      "word_count": 524,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261112_003",
+      "title": "一件小事（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-11-12",
+      "level": 6,
+      "category": "文学",
+      "word_count": 520,
+      "path": "content/wikisource/2026-11-12/wikisource_20261112_003/manifest.json"
     }
   ]
 }

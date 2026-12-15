@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-15T01:02:08",
-  "count": 164,
+  "generated_at": "2026-12-16T05:23:52",
+  "count": 169,
   "items": [
+    {
+      "id": "wikisource_20261216_005",
+      "title": "阿Q正传（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-16",
+      "level": 6,
+      "category": "文学",
+      "word_count": 533,
+      "path": "content/wikisource/2026-12-16/wikisource_20261216_005/manifest.json"
+    },
+    {
+      "id": "wikisource_20261216_003",
+      "title": "故乡（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-16",
+      "level": 6,
+      "category": "文学",
+      "word_count": 527,
+      "path": "content/wikisource/2026-12-16/wikisource_20261216_003/manifest.json"
+    },
+    {
+      "id": "wikisource_20261216_002",
+      "title": "文学改良刍议（胡适·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-16",
+      "level": 9,
+      "category": "社科",
+      "word_count": 500,
+      "path": "content/wikisource/2026-12-16/wikisource_20261216_002/manifest.json"
+    },
+    {
+      "id": "wikisource_20261216_001",
+      "title": "孔乙己（鲁迅·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-16",
+      "level": 7,
+      "category": "文学",
+      "word_count": 523,
+      "path": "content/wikisource/2026-12-16/wikisource_20261216_001/manifest.json"
+    },
+    {
+      "id": "wikisource_20261216_004",
+      "title": "民报发刊词（孙文·节选）",
+      "source": "维基文库·公版书",
+      "published_at": "2026-12-16",
+      "level": 9,
+      "category": "社科",
+      "word_count": 512,
+      "path": "content/wikisource/2026-12-16/wikisource_20261216_004/manifest.json"
+    },
     {
       "id": "wikisource_20261215_004",
       "title": "文学改良刍议（胡适·节选）",
